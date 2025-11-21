@@ -1,0 +1,5 @@
+{
+  "name": "RubyType - English Layout Assistant",
+  "description": "A typography tool that formats English text with IPA phonetics above and Chinese translations below each word.",
+  "requestFramePermissions": []
+}
